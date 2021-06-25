@@ -1,1 +1,1 @@
-Welcome to the SK_Projekt1 wiki!
+SK_Projekt1 is assignment for computer network class. In it we implement small cloud storage. Networking Layers are implemented (client) WinSock and (server) QT network framework. For language we use general C++11, STL, C libs.
